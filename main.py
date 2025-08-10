@@ -250,7 +250,11 @@ class MarketMapBot:
             logger.info("Application started successfully")
             
             logger.info("Starting polling...")
-            await self.application.run_polling(allowed_updates=Update.ALL_TYPES)
+            await self.application.updater.start_polling(allowed_updates=Update.ALL_TYPES)
+            logger.info("Polling started")
+
+            # Wait until the updater is closed (e.g., via signal/stop)
+            await self.application.updater.wait_until_closed()
             logger.info("Polling stopped")
             
         except Exception as e:

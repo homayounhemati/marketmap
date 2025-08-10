@@ -117,7 +117,7 @@ class FavoritesHandler:
             # تغییر دکمه به "حذف از فیوریت"
             keyboard = [
                 [
-                    InlineKeyboardButton("⭐ امتیازدهی", callback_data=f"rate_{channel_id}"),
+                    InlineKeyboardButton("⭐ امتیازدهی", callback_data=f"rate_{channel_id}_5"),
                     InlineKeyboardButton("❤️ حذف از فیوریت", callback_data=f"remove_fav_{channel_id}")
                 ]
             ]
@@ -151,7 +151,7 @@ class FavoritesHandler:
             # تغییر دکمه به "اضافه به فیوریت"
             keyboard = [
                 [
-                    InlineKeyboardButton("⭐ امتیازدهی", callback_data=f"rate_{channel_id}"),
+                    InlineKeyboardButton("⭐ امتیازدهی", callback_data=f"rate_fav_{channel_id}"),
                     InlineKeyboardButton("🤍 اضافه به فیوریت", callback_data=f"add_fav_{channel_id}")
                 ]
             ]
@@ -238,7 +238,7 @@ class FavoritesHandler:
             return InlineKeyboardButton("❤️ حذف از فیوریت", callback_data=f"remove_fav_{channel_id}")
         else:
             return InlineKeyboardButton("🤍 اضافه به فیوریت", callback_data=f"add_fav_{channel_id}")
-
+    
     async def show_favorites(self, update: Update, context: ContextTypes.DEFAULT_TYPE):
         """نمایش فیوریت‌ها"""
         await self.show_favorites_menu(update, context)

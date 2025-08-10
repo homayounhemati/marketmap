@@ -187,3 +187,13 @@ class RatingHandler:
     async def submit_rating(self, update: Update, context: ContextTypes.DEFAULT_TYPE):
         """ثبت امتیاز"""
         await self.process_rating(update, context)
+
+    async def start_rating_from_favorite(self, update: Update, context: ContextTypes.DEFAULT_TYPE):
+        """شروع فرآیند امتیازدهی از دکمه فیوریت"""
+        callback_data = update.callback_query.data  # شکل: rate_fav_{channel_id}
+        parts = callback_data.split('_')
+        if len(parts) != 3:
+            await update.callback_query.answer("❌ خطا در پردازش!")
+            return
+        channel_id = int(parts[2])
+        await self.show_rating_buttons(update, context, channel_id)

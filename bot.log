@@ -1,0 +1,338 @@
+2025-08-10 11:17:17,008 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:17:17,012 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:17:17,012 - __main__ - ERROR - Error during bot initialization: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:17:17,013 - __main__ - ERROR - Critical error starting bot: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:17:17,014 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:17:29,081 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:17:29,082 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:17:29,083 - __main__ - ERROR - Error during bot initialization: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:17:29,085 - __main__ - ERROR - Critical error starting bot: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:17:29,085 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:18:00,450 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:18:00,450 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:18:00,452 - __main__ - ERROR - Error during bot initialization: Only timezones from the pytz library are supported
+2025-08-10 11:18:00,453 - __main__ - ERROR - Critical error starting bot: Only timezones from the pytz library are supported
+2025-08-10 11:18:00,454 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:18:20,747 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:18:20,747 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:18:20,749 - __main__ - ERROR - Error during bot initialization: Only timezones from the pytz library are supported
+2025-08-10 11:18:20,749 - __main__ - ERROR - Critical error starting bot: Only timezones from the pytz library are supported
+2025-08-10 11:18:20,750 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 14:48:46,357 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 14:48:46,358 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 14:48:46,360 - __main__ - ERROR - Error during bot initialization: Only timezones from the pytz library are supported
+2025-08-10 14:48:46,361 - __main__ - ERROR - Critical error starting bot: Only timezones from the pytz library are supported
+2025-08-10 14:48:46,364 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:19:42,605 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:19:42,606 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:19:42,608 - __main__ - ERROR - Error during bot initialization: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:19:42,609 - __main__ - ERROR - Critical error starting bot: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:19:42,609 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:19:48,294 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:19:48,295 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:19:48,296 - __main__ - ERROR - Error during bot initialization: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:19:48,296 - __main__ - ERROR - Critical error starting bot: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:19:48,297 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:20:17,917 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:20:17,918 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:20:17,918 - __main__ - ERROR - Error during bot initialization: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:20:17,919 - __main__ - ERROR - Critical error starting bot: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:20:17,919 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:21:18,229 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:21:18,230 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:21:18,230 - __main__ - ERROR - Error during bot initialization: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:21:18,231 - __main__ - ERROR - Critical error starting bot: Application.__init__() got an unexpected keyword argument 'token'
+2025-08-10 11:21:18,231 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:35:11,119 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:35:11,119 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:35:14,008 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:35:17,528 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:35:17,529 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:35:22,551 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:35:26,076 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:35:26,077 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:35:32,023 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:35:38,039 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:35:38,039 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:35:44,063 - __main__ - ERROR - Error during bot initialization: Application.__init__() missing 9 required keyword-only arguments: 'update_queue', 'updater', 'job_queue', 'update_processor', 'persistence', 'context_types', 'post_init', 'post_shutdown', and 'post_stop'
+2025-08-10 11:35:44,085 - __main__ - ERROR - Critical error starting bot: Application.__init__() missing 9 required keyword-only arguments: 'update_queue', 'updater', 'job_queue', 'update_processor', 'persistence', 'context_types', 'post_init', 'post_shutdown', and 'post_stop'
+2025-08-10 11:35:44,099 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:36:42,172 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:36:42,173 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:36:49,247 - __main__ - ERROR - Error during bot initialization: Application.__init__() missing 9 required keyword-only arguments: 'update_queue', 'updater', 'job_queue', 'update_processor', 'persistence', 'context_types', 'post_init', 'post_shutdown', and 'post_stop'
+2025-08-10 11:36:49,248 - __main__ - ERROR - Critical error starting bot: Application.__init__() missing 9 required keyword-only arguments: 'update_queue', 'updater', 'job_queue', 'update_processor', 'persistence', 'context_types', 'post_init', 'post_shutdown', and 'post_stop'
+2025-08-10 11:36:49,249 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:39:30,864 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:39:30,864 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:39:37,792 - __main__ - ERROR - Error during bot initialization: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-08-10 11:39:37,793 - __main__ - ERROR - Critical error starting bot: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-08-10 11:39:37,793 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:40:34,760 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:40:34,764 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:40:34,766 - __main__ - ERROR - Error during bot initialization: Only timezones from the pytz library are supported
+2025-08-10 11:40:34,767 - __main__ - ERROR - Critical error starting bot: Only timezones from the pytz library are supported
+2025-08-10 11:40:34,768 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:41:08,078 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:41:08,078 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:41:08,080 - __main__ - ERROR - Error during bot initialization: Only timezones from the pytz library are supported
+2025-08-10 11:41:08,081 - __main__ - ERROR - Critical error starting bot: Only timezones from the pytz library are supported
+2025-08-10 11:41:08,081 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:41:25,912 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:41:25,913 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:41:25,915 - __main__ - ERROR - Error during bot initialization: Only timezones from the pytz library are supported
+2025-08-10 11:41:25,915 - __main__ - ERROR - Critical error starting bot: Only timezones from the pytz library are supported
+2025-08-10 11:41:25,915 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:41:44,190 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:41:44,190 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:41:44,192 - __main__ - ERROR - Error during bot initialization: Only timezones from the pytz library are supported
+2025-08-10 11:41:44,193 - __main__ - ERROR - Critical error starting bot: Only timezones from the pytz library are supported
+2025-08-10 11:41:44,193 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:42:02,820 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:42:02,821 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:42:02,823 - __main__ - ERROR - Error during bot initialization: Only timezones from the pytz library are supported
+2025-08-10 11:42:02,823 - __main__ - ERROR - Critical error starting bot: Only timezones from the pytz library are supported
+2025-08-10 11:42:02,824 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:53:09,484 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:53:09,485 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:53:09,612 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:53:09,613 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:53:18,858 - __main__ - INFO - Application created successfully
+2025-08-10 11:53:18,859 - database - INFO - Initializing database...
+2025-08-10 11:53:18,862 - database - INFO - Channels table created/verified
+2025-08-10 11:53:18,866 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:18,868 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:18,870 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:18,871 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:18,874 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:18,875 - __main__ - INFO - Database initialized successfully
+2025-08-10 11:53:18,876 - __main__ - INFO - Setting up handlers...
+2025-08-10 11:53:18,877 - database - INFO - Initializing database...
+2025-08-10 11:53:18,879 - database - INFO - Channels table created/verified
+2025-08-10 11:53:18,880 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:18,886 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:18,890 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:18,892 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:18,901 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:18,903 - database - INFO - Initializing database...
+2025-08-10 11:53:18,907 - database - INFO - Channels table created/verified
+2025-08-10 11:53:18,913 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:18,919 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:18,923 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:18,925 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:18,927 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:18,928 - database - INFO - Initializing database...
+2025-08-10 11:53:18,933 - database - INFO - Channels table created/verified
+2025-08-10 11:53:18,937 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:18,939 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:18,945 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:18,947 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:18,953 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:18,956 - database - INFO - Initializing database...
+2025-08-10 11:53:18,961 - database - INFO - Channels table created/verified
+2025-08-10 11:53:18,963 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:18,967 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:18,976 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:18,978 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:18,979 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:18,983 - __main__ - INFO - Handler instances created successfully
+2025-08-10 11:53:18,991 - __main__ - INFO - Start command handler added
+2025-08-10 11:53:18,993 - __main__ - INFO - Menu handlers added
+2025-08-10 11:53:19,007 - __main__ - INFO - Registration conversation handler added
+2025-08-10 11:53:19,009 - __main__ - INFO - Hot channels handler added
+2025-08-10 11:53:19,010 - __main__ - INFO - Rating handlers added
+2025-08-10 11:53:19,012 - __main__ - INFO - Favorites handlers added
+2025-08-10 11:53:19,025 - __main__ - INFO - Admin handlers added
+2025-08-10 11:53:19,026 - __main__ - INFO - Error handler added
+2025-08-10 11:53:19,027 - __main__ - INFO - All handlers setup completed successfully
+2025-08-10 11:53:19,038 - __main__ - INFO - Handlers setup completed
+2025-08-10 11:53:19,039 - __main__ - INFO - MarketMapBot initialization completed successfully
+2025-08-10 11:53:19,040 - __main__ - INFO - Bot instance created successfully
+2025-08-10 11:53:19,042 - __main__ - INFO - Starting asyncio event loop...
+2025-08-10 11:53:19,044 - __main__ - INFO - Starting نقشه بازار bot...
+2025-08-10 11:53:19,112 - __main__ - INFO - Application created successfully
+2025-08-10 11:53:19,112 - database - INFO - Initializing database...
+2025-08-10 11:53:19,124 - database - INFO - Channels table created/verified
+2025-08-10 11:53:19,126 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:19,126 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:19,127 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:19,128 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:19,129 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:19,130 - __main__ - INFO - Database initialized successfully
+2025-08-10 11:53:19,133 - __main__ - INFO - Setting up handlers...
+2025-08-10 11:53:19,135 - database - INFO - Initializing database...
+2025-08-10 11:53:19,139 - database - INFO - Channels table created/verified
+2025-08-10 11:53:19,140 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:19,141 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:19,142 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:19,143 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:19,144 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:19,146 - database - INFO - Initializing database...
+2025-08-10 11:53:19,154 - database - INFO - Channels table created/verified
+2025-08-10 11:53:19,155 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:19,156 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:19,157 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:19,158 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:19,158 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:19,159 - database - INFO - Initializing database...
+2025-08-10 11:53:19,161 - database - INFO - Channels table created/verified
+2025-08-10 11:53:19,162 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:19,163 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:19,167 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:19,170 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:19,172 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:19,175 - database - INFO - Initializing database...
+2025-08-10 11:53:19,178 - database - INFO - Channels table created/verified
+2025-08-10 11:53:19,180 - database - INFO - Ratings table created/verified
+2025-08-10 11:53:19,187 - database - INFO - Favorites table created/verified
+2025-08-10 11:53:19,188 - database - INFO - Daily requests table created/verified
+2025-08-10 11:53:19,190 - database - INFO - Statistics table created/verified
+2025-08-10 11:53:19,191 - database - INFO - Database initialization completed successfully
+2025-08-10 11:53:19,192 - __main__ - INFO - Handler instances created successfully
+2025-08-10 11:53:19,195 - __main__ - INFO - Start command handler added
+2025-08-10 11:53:19,208 - __main__ - INFO - Menu handlers added
+2025-08-10 11:53:19,213 - __main__ - INFO - Registration conversation handler added
+2025-08-10 11:53:19,213 - __main__ - INFO - Hot channels handler added
+2025-08-10 11:53:19,221 - __main__ - INFO - Rating handlers added
+2025-08-10 11:53:19,224 - __main__ - INFO - Favorites handlers added
+2025-08-10 11:53:19,229 - __main__ - INFO - Admin handlers added
+2025-08-10 11:53:19,234 - __main__ - INFO - Error handler added
+2025-08-10 11:53:19,237 - __main__ - INFO - All handlers setup completed successfully
+2025-08-10 11:53:19,237 - __main__ - INFO - Handlers setup completed
+2025-08-10 11:53:19,238 - __main__ - INFO - MarketMapBot initialization completed successfully
+2025-08-10 11:53:19,240 - __main__ - INFO - Bot instance created successfully
+2025-08-10 11:53:19,240 - __main__ - INFO - Starting asyncio event loop...
+2025-08-10 11:53:19,243 - __main__ - INFO - Starting نقشه بازار bot...
+2025-08-10 11:53:20,738 - __main__ - INFO - Application initialized successfully
+2025-08-10 11:53:20,739 - __main__ - INFO - Application started successfully
+2025-08-10 11:53:20,740 - __main__ - INFO - Starting polling...
+2025-08-10 11:53:20,956 - __main__ - ERROR - Error during bot execution: Cannot close a running event loop
+2025-08-10 11:53:20,958 - __main__ - ERROR - Critical error starting bot: Cannot close a running event loop
+2025-08-10 11:53:20,958 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:53:21,133 - __main__ - ERROR - Error during bot execution: httpx.ConnectError: 
+2025-08-10 11:53:21,138 - __main__ - ERROR - Critical error starting bot: httpx.ConnectError: 
+2025-08-10 11:53:21,139 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:53:51,721 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:53:51,722 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:53:57,272 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:55:39,622 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:55:39,623 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:55:44,811 - __main__ - INFO - Application created successfully
+2025-08-10 11:55:44,811 - database - INFO - Initializing database...
+2025-08-10 11:55:44,814 - database - INFO - Channels table created/verified
+2025-08-10 11:55:44,815 - database - INFO - Ratings table created/verified
+2025-08-10 11:55:44,816 - database - INFO - Favorites table created/verified
+2025-08-10 11:55:44,818 - database - INFO - Daily requests table created/verified
+2025-08-10 11:55:44,819 - database - INFO - Statistics table created/verified
+2025-08-10 11:55:44,820 - database - INFO - Database initialization completed successfully
+2025-08-10 11:55:44,824 - __main__ - INFO - Database initialized successfully
+2025-08-10 11:55:44,827 - __main__ - INFO - Setting up handlers...
+2025-08-10 11:55:44,828 - database - INFO - Initializing database...
+2025-08-10 11:55:44,834 - database - INFO - Channels table created/verified
+2025-08-10 11:55:44,835 - database - INFO - Ratings table created/verified
+2025-08-10 11:55:44,838 - database - INFO - Favorites table created/verified
+2025-08-10 11:55:44,841 - database - INFO - Daily requests table created/verified
+2025-08-10 11:55:44,843 - database - INFO - Statistics table created/verified
+2025-08-10 11:55:44,848 - database - INFO - Database initialization completed successfully
+2025-08-10 11:55:44,848 - database - INFO - Initializing database...
+2025-08-10 11:55:44,850 - database - INFO - Channels table created/verified
+2025-08-10 11:55:44,851 - database - INFO - Ratings table created/verified
+2025-08-10 11:55:44,853 - database - INFO - Favorites table created/verified
+2025-08-10 11:55:44,857 - database - INFO - Daily requests table created/verified
+2025-08-10 11:55:44,861 - database - INFO - Statistics table created/verified
+2025-08-10 11:55:44,863 - database - INFO - Database initialization completed successfully
+2025-08-10 11:55:44,864 - database - INFO - Initializing database...
+2025-08-10 11:55:44,867 - database - INFO - Channels table created/verified
+2025-08-10 11:55:44,868 - database - INFO - Ratings table created/verified
+2025-08-10 11:55:44,871 - database - INFO - Favorites table created/verified
+2025-08-10 11:55:44,872 - database - INFO - Daily requests table created/verified
+2025-08-10 11:55:44,874 - database - INFO - Statistics table created/verified
+2025-08-10 11:55:44,875 - database - INFO - Database initialization completed successfully
+2025-08-10 11:55:44,875 - database - INFO - Initializing database...
+2025-08-10 11:55:44,883 - database - INFO - Channels table created/verified
+2025-08-10 11:55:44,887 - database - INFO - Ratings table created/verified
+2025-08-10 11:55:44,889 - database - INFO - Favorites table created/verified
+2025-08-10 11:55:44,891 - database - INFO - Daily requests table created/verified
+2025-08-10 11:55:44,892 - database - INFO - Statistics table created/verified
+2025-08-10 11:55:44,893 - database - INFO - Database initialization completed successfully
+2025-08-10 11:55:44,894 - __main__ - INFO - Handler instances created successfully
+2025-08-10 11:55:44,895 - __main__ - INFO - Start command handler added
+2025-08-10 11:55:44,897 - __main__ - INFO - Menu handlers added
+2025-08-10 11:55:44,902 - __main__ - INFO - Registration conversation handler added
+2025-08-10 11:55:44,903 - __main__ - INFO - Hot channels handler added
+2025-08-10 11:55:44,915 - __main__ - INFO - Rating handlers added
+2025-08-10 11:55:44,918 - __main__ - INFO - Favorites handlers added
+2025-08-10 11:55:44,925 - __main__ - INFO - Admin handlers added
+2025-08-10 11:55:44,927 - __main__ - INFO - Error handler added
+2025-08-10 11:55:44,928 - __main__ - INFO - All handlers setup completed successfully
+2025-08-10 11:55:44,929 - __main__ - INFO - Handlers setup completed
+2025-08-10 11:55:44,930 - __main__ - INFO - MarketMapBot initialization completed successfully
+2025-08-10 11:55:44,932 - __main__ - INFO - Bot instance created successfully
+2025-08-10 11:55:44,933 - __main__ - INFO - Starting asyncio event loop...
+2025-08-10 11:55:44,935 - __main__ - INFO - Starting نقشه بازار bot...
+2025-08-10 11:55:46,106 - __main__ - INFO - Application initialized successfully
+2025-08-10 11:55:46,106 - __main__ - INFO - Application started successfully
+2025-08-10 11:55:46,107 - __main__ - INFO - Starting polling...
+2025-08-10 11:55:46,304 - __main__ - ERROR - Error during bot execution: Cannot close a running event loop
+2025-08-10 11:55:46,306 - __main__ - ERROR - Critical error starting bot: Cannot close a running event loop
+2025-08-10 11:55:46,307 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 11:58:02,420 - __main__ - INFO - === Starting MarketMapBot Application ===
+2025-08-10 11:58:02,421 - __main__ - INFO - Initializing MarketMapBot...
+2025-08-10 11:58:08,163 - __main__ - INFO - Application created successfully
+2025-08-10 11:58:08,166 - database - INFO - Initializing database...
+2025-08-10 11:58:08,175 - database - INFO - Channels table created/verified
+2025-08-10 11:58:08,192 - database - INFO - Ratings table created/verified
+2025-08-10 11:58:08,199 - database - INFO - Favorites table created/verified
+2025-08-10 11:58:08,208 - database - INFO - Daily requests table created/verified
+2025-08-10 11:58:08,214 - database - INFO - Statistics table created/verified
+2025-08-10 11:58:08,222 - database - INFO - Database initialization completed successfully
+2025-08-10 11:58:08,235 - __main__ - INFO - Database initialized successfully
+2025-08-10 11:58:08,276 - __main__ - INFO - Setting up handlers...
+2025-08-10 11:58:08,292 - database - INFO - Initializing database...
+2025-08-10 11:58:08,303 - database - INFO - Channels table created/verified
+2025-08-10 11:58:08,321 - database - INFO - Ratings table created/verified
+2025-08-10 11:58:08,324 - database - INFO - Favorites table created/verified
+2025-08-10 11:58:08,325 - database - INFO - Daily requests table created/verified
+2025-08-10 11:58:08,346 - database - INFO - Statistics table created/verified
+2025-08-10 11:58:08,373 - database - INFO - Database initialization completed successfully
+2025-08-10 11:58:08,387 - database - INFO - Initializing database...
+2025-08-10 11:58:08,398 - database - INFO - Channels table created/verified
+2025-08-10 11:58:08,534 - database - INFO - Ratings table created/verified
+2025-08-10 11:58:08,660 - database - INFO - Favorites table created/verified
+2025-08-10 11:58:08,791 - database - INFO - Daily requests table created/verified
+2025-08-10 11:58:08,907 - database - INFO - Statistics table created/verified
+2025-08-10 11:58:09,031 - database - INFO - Database initialization completed successfully
+2025-08-10 11:58:09,160 - database - INFO - Initializing database...
+2025-08-10 11:58:09,203 - database - INFO - Channels table created/verified
+2025-08-10 11:58:09,218 - database - INFO - Ratings table created/verified
+2025-08-10 11:58:09,230 - database - INFO - Favorites table created/verified
+2025-08-10 11:58:09,240 - database - INFO - Daily requests table created/verified
+2025-08-10 11:58:09,357 - database - INFO - Statistics table created/verified
+2025-08-10 11:58:09,432 - database - INFO - Database initialization completed successfully
+2025-08-10 11:58:09,457 - database - INFO - Initializing database...
+2025-08-10 11:58:09,474 - database - INFO - Channels table created/verified
+2025-08-10 11:58:09,509 - database - INFO - Ratings table created/verified
+2025-08-10 11:58:09,513 - database - INFO - Favorites table created/verified
+2025-08-10 11:58:09,546 - database - INFO - Daily requests table created/verified
+2025-08-10 11:58:09,564 - database - INFO - Statistics table created/verified
+2025-08-10 11:58:09,580 - database - INFO - Database initialization completed successfully
+2025-08-10 11:58:09,592 - __main__ - INFO - Handler instances created successfully
+2025-08-10 11:58:09,623 - __main__ - INFO - Start command handler added
+2025-08-10 11:58:09,626 - __main__ - INFO - Menu handlers added
+2025-08-10 11:58:09,667 - __main__ - INFO - Registration conversation handler added
+2025-08-10 11:58:09,683 - __main__ - INFO - Hot channels handler added
+2025-08-10 11:58:09,691 - __main__ - INFO - Rating handlers added
+2025-08-10 11:58:09,698 - __main__ - INFO - Favorites handlers added
+2025-08-10 11:58:09,728 - __main__ - INFO - Admin handlers added
+2025-08-10 11:58:09,732 - __main__ - INFO - Error handler added
+2025-08-10 11:58:09,745 - __main__ - INFO - All handlers setup completed successfully
+2025-08-10 11:58:09,748 - __main__ - INFO - Handlers setup completed
+2025-08-10 11:58:09,763 - __main__ - INFO - MarketMapBot initialization completed successfully
+2025-08-10 11:58:09,795 - __main__ - INFO - Bot instance created successfully
+2025-08-10 11:58:09,813 - __main__ - INFO - Starting asyncio event loop...
+2025-08-10 11:58:09,847 - __main__ - INFO - Starting نقشه بازار bot...
+2025-08-10 11:58:11,821 - __main__ - INFO - Application initialized successfully
+2025-08-10 11:58:11,822 - __main__ - INFO - Application started successfully
+2025-08-10 11:58:11,823 - __main__ - INFO - Starting polling...
+2025-08-10 11:58:12,012 - __main__ - ERROR - Error during bot execution: Cannot close a running event loop
+2025-08-10 11:58:12,015 - __main__ - ERROR - Critical error starting bot: Cannot close a running event loop
+2025-08-10 11:58:12,015 - __main__ - INFO - === MarketMapBot Application Shutdown ===

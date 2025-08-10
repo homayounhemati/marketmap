@@ -336,3 +336,105 @@
 2025-08-10 11:58:12,012 - __main__ - ERROR - Error during bot execution: Cannot close a running event loop
 2025-08-10 11:58:12,015 - __main__ - ERROR - Critical error starting bot: Cannot close a running event loop
 2025-08-10 11:58:12,015 - __main__ - INFO - === MarketMapBot Application Shutdown ===
+2025-08-10 12:41:37,727 - main - INFO - Initializing MarketMapBot...
+2025-08-10 12:41:37,767 - main - INFO - Application created successfully
+2025-08-10 12:41:37,767 - database - INFO - Initializing database...
+2025-08-10 12:41:37,768 - database - INFO - Channels table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Ratings table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Favorites table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Daily requests table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Statistics table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Database initialization completed successfully
+2025-08-10 12:41:37,768 - main - INFO - Database initialized successfully
+2025-08-10 12:41:37,768 - main - INFO - Setting up handlers...
+2025-08-10 12:41:37,768 - database - INFO - Initializing database...
+2025-08-10 12:41:37,768 - database - INFO - Channels table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Ratings table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Favorites table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Daily requests table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Statistics table created/verified
+2025-08-10 12:41:37,768 - database - INFO - Database initialization completed successfully
+2025-08-10 12:41:37,768 - database - INFO - Initializing database...
+2025-08-10 12:41:37,769 - database - INFO - Channels table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Ratings table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Favorites table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Daily requests table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Statistics table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Database initialization completed successfully
+2025-08-10 12:41:37,769 - database - INFO - Initializing database...
+2025-08-10 12:41:37,769 - database - INFO - Channels table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Ratings table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Favorites table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Daily requests table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Statistics table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Database initialization completed successfully
+2025-08-10 12:41:37,769 - database - INFO - Initializing database...
+2025-08-10 12:41:37,769 - database - INFO - Channels table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Ratings table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Favorites table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Daily requests table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Statistics table created/verified
+2025-08-10 12:41:37,769 - database - INFO - Database initialization completed successfully
+2025-08-10 12:41:37,769 - main - INFO - Handler instances created successfully
+2025-08-10 12:41:37,769 - main - INFO - Start command handler added
+2025-08-10 12:41:37,769 - main - INFO - Menu handlers added
+2025-08-10 12:41:37,770 - main - INFO - Registration conversation handler added
+2025-08-10 12:41:37,770 - main - INFO - Hot channels handler added
+2025-08-10 12:41:37,770 - main - INFO - Rating handlers added
+2025-08-10 12:41:37,770 - main - INFO - Favorites handlers added
+2025-08-10 12:41:37,770 - main - INFO - Admin handlers added
+2025-08-10 12:41:37,771 - main - INFO - Error handler added
+2025-08-10 12:41:37,771 - main - INFO - All handlers setup completed successfully
+2025-08-10 12:41:37,771 - main - INFO - Handlers setup completed
+2025-08-10 12:41:37,771 - main - INFO - MarketMapBot initialization completed successfully
+2025-08-10 12:43:06,627 - main - INFO - Initializing MarketMapBot...
+2025-08-10 12:43:06,668 - main - INFO - Application created successfully
+2025-08-10 12:43:06,668 - database - INFO - Initializing database...
+2025-08-10 12:43:06,669 - database - INFO - Channels table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Ratings table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Favorites table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Daily requests table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Statistics table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Database initialization completed successfully
+2025-08-10 12:43:06,669 - main - INFO - Database initialized successfully
+2025-08-10 12:43:06,669 - main - INFO - Setting up handlers...
+2025-08-10 12:43:06,669 - database - INFO - Initializing database...
+2025-08-10 12:43:06,669 - database - INFO - Channels table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Ratings table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Favorites table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Daily requests table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Statistics table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Database initialization completed successfully
+2025-08-10 12:43:06,669 - database - INFO - Initializing database...
+2025-08-10 12:43:06,669 - database - INFO - Channels table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Ratings table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Favorites table created/verified
+2025-08-10 12:43:06,669 - database - INFO - Daily requests table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Statistics table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Database initialization completed successfully
+2025-08-10 12:43:06,670 - database - INFO - Initializing database...
+2025-08-10 12:43:06,670 - database - INFO - Channels table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Ratings table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Favorites table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Daily requests table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Statistics table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Database initialization completed successfully
+2025-08-10 12:43:06,670 - database - INFO - Initializing database...
+2025-08-10 12:43:06,670 - database - INFO - Channels table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Ratings table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Favorites table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Daily requests table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Statistics table created/verified
+2025-08-10 12:43:06,670 - database - INFO - Database initialization completed successfully
+2025-08-10 12:43:06,670 - main - INFO - Handler instances created successfully
+2025-08-10 12:43:06,670 - main - INFO - Start command handler added
+2025-08-10 12:43:06,670 - main - INFO - Menu handlers added
+2025-08-10 12:43:06,671 - main - INFO - Registration conversation handler added
+2025-08-10 12:43:06,671 - main - INFO - Hot channels handler added
+2025-08-10 12:43:06,671 - main - INFO - Rating handlers added
+2025-08-10 12:43:06,671 - main - INFO - Favorites handlers added
+2025-08-10 12:43:06,671 - main - INFO - Admin handlers added
+2025-08-10 12:43:06,671 - main - INFO - Error handler added
+2025-08-10 12:43:06,671 - main - INFO - All handlers setup completed successfully
+2025-08-10 12:43:06,672 - main - INFO - Handlers setup completed
+2025-08-10 12:43:06,672 - main - INFO - MarketMapBot initialization completed successfully

@@ -15,7 +15,7 @@ from handlers.menu import MenuHandler
 from handlers.registration import RegistrationHandler, USERNAME, TITLE, DESCRIPTION, LOGO, HASHTAG1, HASHTAG2, INSTAGRAM, PHONE, CONFIRM
 from handlers.rating import RatingHandler
 from handlers.favorites import FavoritesHandler
-from handlers.admin import AdminHandler, DELETE_CONFIRM
+from handlers.admin import AdminHandler, DELETE_CONFIRM, REJECT_CHANNEL
 from database import Database
 
 # تنظیم timezone برای حل مشکل APScheduler
@@ -104,8 +104,8 @@ class MarketMapBot:
                     HASHTAG2: [MessageHandler(filters.TEXT & ~filters.COMMAND, registration_handler.get_hashtag2)],
                     INSTAGRAM: [MessageHandler(filters.TEXT & ~filters.COMMAND, registration_handler.get_instagram)],
                     PHONE: [MessageHandler(filters.TEXT & ~filters.COMMAND, registration_handler.get_phone)],
-                    CONFIRM: [CallbackQueryHandler(registration_handler.confirm_registration, pattern="^confirm$"),
-                              CallbackQueryHandler(registration_handler.cancel_registration, pattern="^cancel$")]
+                    CONFIRM: [CallbackQueryHandler(registration_handler.confirm_registration, pattern="^confirm_registration$"),
+                              CallbackQueryHandler(registration_handler.cancel_registration, pattern="^cancel_registration$")]
                 },
                 fallbacks=[CallbackQueryHandler(registration_handler.cancel, pattern="^cancel$")]
             )
@@ -117,40 +117,56 @@ class MarketMapBot:
             logger.info("Hot channels handler added")
             
             # امتیازدهی
-            self.application.add_handler(CallbackQueryHandler(rating_handler.show_rating_menu, pattern="^rate_"))
-            self.application.add_handler(CallbackQueryHandler(rating_handler.submit_rating, pattern="^submit_rating_"))
+            self.application.add_handler(CallbackQueryHandler(rating_handler.show_rating_menu, pattern="^rate_menu$"))
+            self.application.add_handler(CallbackQueryHandler(rating_handler.process_rating, pattern="^rate_\\d+_\\d+$"))
+            self.application.add_handler(CallbackQueryHandler(rating_handler.start_rating_from_favorite, pattern="^rate_fav_\\d+$"))
+            self.application.add_handler(CallbackQueryHandler(rating_handler.show_change_rating, pattern="^change_rate_\\d+$"))
+            self.application.add_handler(CallbackQueryHandler(rating_handler.close_rating, pattern="^close_rating$"))
             logger.info("Rating handlers added")
             
             # فیوریت‌ها
             self.application.add_handler(CallbackQueryHandler(favorites_handler.show_favorites, pattern="^favorites$"))
-            self.application.add_handler(CallbackQueryHandler(favorites_handler.add_favorite, pattern="^add_fav_"))
-            self.application.add_handler(CallbackQueryHandler(favorites_handler.remove_favorite, pattern="^remove_fav_"))
+            self.application.add_handler(CallbackQueryHandler(favorites_handler.add_favorite, pattern="^add_fav_\\d+$"))
+            self.application.add_handler(CallbackQueryHandler(favorites_handler.remove_favorite, pattern="^remove_fav_\\d+$"))
             logger.info("Favorites handlers added")
             
             # ادمین
-            self.application.add_handler(CallbackQueryHandler(admin_handler.show_admin_menu, pattern="^admin$"))
+            self.application.add_handler(CallbackQueryHandler(admin_handler.show_admin_menu, pattern="^(admin|admin_menu)$"))
             self.application.add_handler(CallbackQueryHandler(admin_handler.show_pending_channels, pattern="^admin_pending$"))
-            self.application.add_handler(CallbackQueryHandler(admin_handler.approve_channel, pattern="^approve_"))
-            self.application.add_handler(CallbackQueryHandler(admin_handler.reject_channel, pattern="^reject$"))
+            self.application.add_handler(CallbackQueryHandler(admin_handler.approve_channel, pattern="^approve_\\d+$"))
+            self.application.add_handler(CallbackQueryHandler(admin_handler.reject_channel, pattern="^reject_\\d+$"))
             self.application.add_handler(CallbackQueryHandler(admin_handler.show_statistics, pattern="^admin_stats$"))
             self.application.add_handler(CallbackQueryHandler(admin_handler.backup_database, pattern="^admin_backup$"))
             self.application.add_handler(CallbackQueryHandler(admin_handler.restore_database, pattern="^admin_restore$"))
             self.application.add_handler(CallbackQueryHandler(admin_handler.show_delete_posts_menu, pattern="^admin_delete_posts$"))
-            self.application.add_handler(CallbackQueryHandler(admin_handler.delete_channel, pattern="^delete_channel_"))
+            self.application.add_handler(CallbackQueryHandler(admin_handler.delete_channel, pattern="^delete_channel_\\d+$"))
             self.application.add_handler(CallbackQueryHandler(admin_handler.navigate_delete_channels, pattern="^(prev_delete_channel|next_delete_channel)$"))
             self.application.add_handler(CallbackQueryHandler(admin_handler.show_delete_by_id_input, pattern="^delete_by_id$"))
-            
-            # Conversation handler برای حذف کانال با ID
+            # ثبت مکالمه برای دریافت دلیل رد و حذف با شناسه
+            admin_reject_conv = ConversationHandler(
+                entry_points=[CallbackQueryHandler(admin_handler.reject_channel, pattern="^reject_\\d+$")],
+                states={
+                    REJECT_CHANNEL: [MessageHandler(filters.TEXT & ~filters.COMMAND, admin_handler.get_rejection_reason)]
+                },
+                fallbacks=[CallbackQueryHandler(admin_handler.show_admin_menu, pattern="^(admin|admin_menu)$")]
+            )
+            self.application.add_handler(admin_reject_conv)
+
             admin_delete_conv_handler = ConversationHandler(
                 entry_points=[CallbackQueryHandler(admin_handler.show_delete_by_id_input, pattern="^delete_by_id$")],
                 states={
                     DELETE_CONFIRM: [MessageHandler(filters.TEXT & ~filters.COMMAND, admin_handler.delete_channel_by_id)]
                 },
-                fallbacks=[CallbackQueryHandler(admin_handler.show_admin_menu, pattern="^admin$")]
+                fallbacks=[CallbackQueryHandler(admin_handler.show_admin_menu, pattern="^(admin|admin_menu)$")]
             )
             self.application.add_handler(admin_delete_conv_handler)
             
             logger.info("Admin handlers added")
+            
+            # ناوبری فیوریت‌ها
+            self.application.add_handler(CallbackQueryHandler(favorites_handler.navigate_favorites, pattern="^(prev_favorite|next_favorite)$"))
+            # دکمه امتیازدهی از داخل فیوریت‌ها
+            self.application.add_handler(CallbackQueryHandler(rating_handler.process_rating, pattern="^rate_fav_\\d+_\\d+$"))
             
             # بازگشت به منو
             self.application.add_handler(CallbackQueryHandler(menu_handler.show_main_menu, pattern="^back_to_menu$"))
@@ -234,7 +250,11 @@ class MarketMapBot:
             logger.info("Application started successfully")
             
             logger.info("Starting polling...")
-            await self.application.run_polling(allowed_updates=Update.ALL_TYPES)
+            await self.application.updater.start_polling(allowed_updates=Update.ALL_TYPES)
+            logger.info("Polling started")
+
+            # Wait until the updater is closed (e.g., via signal/stop)
+            await self.application.updater.wait_until_closed()
             logger.info("Polling stopped")
             
         except Exception as e:

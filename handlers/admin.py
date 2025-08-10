@@ -6,6 +6,8 @@ import asyncio
 
 # حالت‌های ادمین - فقط برای conversation handler حذف کانال
 DELETE_CONFIRM = 0
+# تعریف وضعیت‌های مکالمه برای جلوگیری از NameError در return ها
+ADMIN_MENU, PENDING_CHANNELS, REJECT_CHANNEL, DELETE_POSTS = range(1, 5)
 
 class AdminHandler:
     def __init__(self):
